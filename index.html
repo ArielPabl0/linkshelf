@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>LinkShelf</title>
+</head>
+
+<body>
+    <header>
+        <h1>LinkShelf</h1>
+        <p>Your personal bookmark manager.</p>
+    </header>
+
+    <main>
+        <!-- Add a Bookmark Section -->
+        <section>
+            <h2>Add a Bookmark</h2>
+
+            <form>
+                <label for="title">Website Name</label>
+                <input type="text" id="title" required>
+
+                <label for="url">Website URL</label>
+                <input type="url" id="url" required>
+
+                <button type="submit">Add Bookmark</button>
+            </form>
+        </section>
+        <!-- Saved Bookmarks Section -->
+        <section>
+            <h2>Saved Bookmarks</h2>
+
+            <ul id="bookmark-list">
+                <li>
+                    <a href="https://github.com">GitHub</a>
+                </li>
+                <li>
+                    <a href="https://www.wikipedia.org/">Wikipedia</a>
+                </li>
+            </ul>
+        </section>
+    </main>
+</body>
+
+</html>
