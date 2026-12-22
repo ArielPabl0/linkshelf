@@ -1,0 +1,76 @@
+body {
+    background-color: #f4f4f4;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #1e293b;
+    color: white;
+    padding: 20px;
+}
+
+h2 {
+    color: darkblue;
+}
+
+section {
+    background-color: white;
+    padding: 40px;
+    border: 1px solid #d1d5db;
+    margin-bottom: 40px;
+    border-radius: 8px;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font: inherit;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font: inherit;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+
+
+#bookmark-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#bookmark-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+#bookmark-list a {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+    
